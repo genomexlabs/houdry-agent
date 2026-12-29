@@ -12,7 +12,7 @@ export const enMemoryLayers: MemoryLayersTranslations = {
   providerDesc: name => `${name} adds its own recall to every session, on top of the built-in layer.`,
   providerNotReadyDesc: name =>
     `${name} is the saved provider but adds no recall until it is ready. The built-in layer works either way.`,
-  providerUnknownDesc: name => `${name} is the saved provider; Hermes couldn't read whether it is ready.`,
+  providerUnknownDesc: name => `${name} is the saved provider; Houdry couldn't read whether it is ready.`,
   statusUnavailable: 'Memory status unavailable',
   statusUnavailableDesc: "Couldn't read which memory provider is active or whether it is ready.",
   retry: 'Retry',
@@ -34,7 +34,7 @@ export const enMemoryLayers: MemoryLayersTranslations = {
     description: 'Review the changes Hermes wants to save to memory before they take effect.',
     loading: 'Loading pending memory changes…',
     emptyTitle: 'No pending memory changes',
-    emptyDescription: 'Hermes has nothing waiting for review. New memory writes appear here when approval is on.',
+    emptyDescription: 'Houdry has nothing waiting for review. New memory writes appear here when approval is on.',
     originBackground: 'Background review',
     originForeground: 'Proposed edit',
     originUnknown: 'Memory change',

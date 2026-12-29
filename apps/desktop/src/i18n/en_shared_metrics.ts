@@ -4,7 +4,7 @@ export const enSharedMetrics: Translations['sharedMetrics'] = {
   consentTitle: 'Share usage stats?',
   dialogTitle: 'Usage stats',
   consentBody:
-    'Hermes can count how you use it: session length, which models and tools run, and when something fails. It never records your messages, files, paths or error text.',
+    'Houdry can count how you use it: session length, which models and tools run, and when something fails. It never records your messages, files, paths or error text.',
   whatIsCollected: 'What is counted',
   collectedActivity: 'Sessions: length, outcome, error type, active time per day',
   collectedModels: 'Models, token totals, Welcome or Portal routes, retries and fallbacks. Also: what triggered installs, interrupted tasks and metrics delivery status',
@@ -22,7 +22,7 @@ export const enSharedMetrics: Translations['sharedMetrics'] = {
   sendLabel: 'Share usage stats with Nous',
   sendDesc:
     'Counts only, sent once a day with a random ID for this profile. Never your messages, files, paths or error text.',
-  unavailable: 'Update the Hermes backend to change this setting.',
+  unavailable: 'Update the Houdry backend to change this setting.',
   stripBody: 'Counts only. Never your messages or files.',
   stripReaskBody: 'Asking once more: an earlier version could save “No thanks” before you saw this.',
   stripChoices: { share: 'Share with Nous', off: 'No thanks' },

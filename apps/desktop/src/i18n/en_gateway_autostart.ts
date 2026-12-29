@@ -20,7 +20,7 @@ export const enGatewayAutostart: GatewayAutostartCopy = {
   unavailable: {
     managed: 'Your system configuration manages this, so Hermes cannot change it here.',
     aliasUnavailable:
-      'Turn on the Hermes app execution alias in Windows Settings > Apps > Advanced app settings > App execution aliases, then try again.',
+      'Turn on the Houdry app execution alias in Windows Settings > Apps > Advanced app settings > App execution aliases, then try again.',
     container: 'Not available when Hermes runs in a container.',
     unsupported: "This computer can't run Hermes in the background at login."
   }

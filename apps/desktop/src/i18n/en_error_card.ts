@@ -20,7 +20,7 @@ export const enErrorCard: Pick<ThreadCopy, ErrorCardCopyKey> = {
     disk: 'Disk full',
     endpoint: "Can't reach your model server",
     gateway: "Couldn't send your message",
-    generic: "Hermes couldn't finish this reply",
+    generic: "Houdry couldn't finish this reply",
     provider: 'The AI service returned an error',
     runtime: 'Hermes hit a problem',
     streaming: 'The reply was cut off'
@@ -29,7 +29,7 @@ export const enErrorCard: Pick<ThreadCopy, ErrorCardCopyKey> = {
     auth: 'The AI service rejected your sign-in. Check the credentials for this provider, then send your message again.',
     billing: 'Your account has no credits left for this provider. Top up or switch provider, then send again.',
     disk: 'Your disk is full, so Hermes could not save this conversation. Free some space, then retry.',
-    endpoint: "Hermes can't reach your custom model server. Check that it is running, then send your message again.",
+    endpoint: "Houdry can't reach your custom model server. Check that it is running, then send your message again.",
     gateway:
       'Hermes hit an internal problem starting this reply. Send your message again; if it keeps happening, send diagnostics.',
     generic: 'Something went wrong while Hermes was replying. Retry, or copy the details if it keeps happening.',

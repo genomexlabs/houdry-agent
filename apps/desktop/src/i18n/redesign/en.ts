@@ -19,7 +19,7 @@ export const enRedesign: RedesignOverlay = {
     sendDesc:
       'Counts only, sent once a day with a random ID for this agent. Never your messages, files, paths or error text.',
     consentBody:
-      'Hermes can count how you use it: chat length, which models and tools run, and when something fails. It never records your messages, files, paths or error text.',
+      'Houdry can count how you use it: chat length, which models and tools run, and when something fails. It never records your messages, files, paths or error text.',
     collectedActivity: 'Chats: length, outcome, error type, active time per day'
   },
   appTour: {
@@ -140,7 +140,7 @@ export const enRedesign: RedesignOverlay = {
         'Change settings in Settings, or edit config.yaml with `hermes config edit` on the machine running Hermes.',
       historyHermes: 'Agent',
       saveLegacyRefused:
-        'Not saved: Hermes on this machine cannot export a redacted, named or non-JSON copy. Update Hermes, or run /save with no options to write raw JSON on that machine.',
+        'Not saved: Hermes on this machine cannot export a redacted, named or non-JSON copy. Update Houdry, or run /save with no options to write raw JSON on that machine.',
       savedOnHost: path => `Saved on the machine running Hermes: ${path}`,
       exportRemote:
         '/export packages an agent from the machine running Hermes, which is not this computer. Run `hermes profile export` on that machine.',
@@ -288,7 +288,7 @@ export const enRedesign: RedesignOverlay = {
       channel: {
         backendTitle: 'Machine update channel',
         heldBody: v =>
-          `This build is newer than release ${v}. Your chats already use a Hermes runtime that ${v} cannot open, so Hermes stays on this build until a newer release ships.`
+          `This build is newer than release ${v}. Your chats already use a Houdry runtime that ${v} cannot open, so Hermes stays on this build until a newer release ships.`
       }
     },
     connections: {
@@ -330,15 +330,15 @@ export const enRedesign: RedesignOverlay = {
         pendingOn: 'Saved. The web app will be available after Hermes restarts.',
         pendingOff: 'Turned off. The web app stays available until Hermes restarts.',
         unavailableDetail: reason => `Houdry Agent couldn't start the web app: ${reason}`,
-        restartBusy: "Saved. A chat is running, so Hermes didn't restart. Choose Restart Hermes once it ends.",
-        restartFailed: "Saved, but Hermes couldn't restart. Choose Restart Hermes to try again.",
-        restartFailedBecause: reason => `Hermes couldn't restart: ${reason}`,
-        startTimedOut: "Hermes didn't start the web app within 90 seconds.",
-        stopTimedOut: "Hermes didn't stop the web app within 90 seconds.",
+        restartBusy: "Saved. A chat is running, so Houdry didn't restart. Choose Restart Houdry once it ends.",
+        restartFailed: "Saved, but Houdry couldn't restart. Choose Restart Houdry to try again.",
+        restartFailedBecause: reason => `Houdry couldn't restart: ${reason}`,
+        startTimedOut: "Houdry didn't start the web app within 90 seconds.",
+        stopTimedOut: "Houdry didn't stop the web app within 90 seconds.",
         startStages: {
           restarting: 'Restarting Hermes to start the web app.'
         },
-        restartGateway: 'Restart Hermes',
+        restartGateway: 'Restart Houdry',
         multiAccount: providers =>
           `Sign-in through ${providers} can let in more than one account. Everyone who signs in acts as you, with the same chats, memory, agents and terminal. Give each person their own agent or Hermes install.`
       },
@@ -468,12 +468,12 @@ export const enRedesign: RedesignOverlay = {
         'The agent half is not installed for this agent, and this package was copied in by hand (no catalog entry or git remote), so it cannot be installed from here. Copy its folder into the agent’s directory or reinstall from Git.',
       empty: 'No plugins installed for this agent.',
       alreadyInstalled: (name: string) => `${name} is already installed for this agent.`,
-      updated: (name: string) => `${name} updated to the current catalog pin. Restart Hermes to apply.`,
+      updated: (name: string) => `${name} updated to the current catalog pin. Restart Houdry to apply.`,
       autoUpdateTip: hours =>
         `Apply plugin updates automatically when Hermes checks (every ${hours} h). Updated code loads in new chats.`,
       uninstallConfirmBody: (name: string, profile: string) =>
         `This deletes the plugin's files from the ${profile} agent. Any desktop half it shipped is removed with it. Reinstall it from the catalog or from Git at any time.`,
-      uninstalled: (name: string) => `${name} uninstalled. Restart Hermes to unload it.`,
+      uninstalled: (name: string) => `${name} uninstalled. Restart Houdry to unload it.`,
       settingsForm: {
         secretStoredAs: (env: string) =>
           `Stored in the agent's .env as ${env}, never in config.yaml; leave blank to keep the current value.`
@@ -505,9 +505,9 @@ export const enRedesign: RedesignOverlay = {
     },
     gatewayRunning: 'Messaging is running',
     gatewayStopped: 'Messaging is stopped',
-    restartGateway: 'Restart Hermes',
+    restartGateway: 'Restart Houdry',
     gatewayRestartFailed: 'Hermes restart failed.',
-    sharedGatewayRestartTitle: 'Restart Hermes for all agents?',
+    sharedGatewayRestartTitle: 'Restart Houdry for all agents?',
     sharedGatewayRestartDescription: bots => `All agents on this device reconnect: ${bots}`,
     sharedGatewayRestarted: count => `Hermes restarted (${count} ${count === 1 ? 'agent' : 'agents'})`,
     searchPlaceholder: 'Search chats, views, and actions',
@@ -542,7 +542,7 @@ export const enRedesign: RedesignOverlay = {
     states: {
       gateway_stopped: 'Messaging is stopped'
     },
-    hintPendingRestart: 'Restart Hermes from the status bar to apply this change.',
+    hintPendingRestart: 'Restart Houdry from the status bar to apply this change.',
     sharedListenerUrl: 'Available at',
     hintGatewayStopped: 'Start Hermes from the status bar to connect.',
     gatewayStopped: 'Messaging is stopped',
@@ -550,10 +550,10 @@ export const enRedesign: RedesignOverlay = {
     restartToReconnect: 'New credentials take effect after you restart Hermes.',
     appliedLive: 'Applied without restarting Hermes.',
     connectingLive: 'Connecting with the new credentials.',
-    restartNeeded: 'Saved. Restart Hermes to apply your messaging settings.',
+    restartNeeded: 'Saved. Restart Houdry to apply your messaging settings.',
     relayLink: {
       managedNote: (platform: string) =>
-        `Team Gateway carries messaging on this deployment, so Hermes turns the direct ${platform} connection off at every start. To run it alongside the relay, set GATEWAY_RELAY_ALLOW_DIRECT_PLATFORMS=true in the Hermes service's environment (a direct connection keeps the instance from scaling to zero and can deliver messages twice).`
+        `Team Gateway carries messaging on this deployment, so Hermes turns the direct ${platform} connection off at every start. To run it alongside the relay, set GATEWAY_RELAY_ALLOW_DIRECT_PLATFORMS=true in the Houdry service's environment (a direct connection keeps the instance from scaling to zero and can deliver messages twice).`
     },
     telegramQr: {
       savedRestarting: 'Telegram saved; restarting Hermes…',
@@ -572,8 +572,8 @@ export const enRedesign: RedesignOverlay = {
     disabledBody:
       'Webhooks work independently of chat channels. Enable them here to accept incoming HTTP events; chat channels are only needed when a subscription delivers to Telegram, Discord, Slack, or another channel.',
     restarting: 'Restarting Hermes...',
-    restartNeeded: 'Webhooks are enabled. Restart Hermes to start receiving events.',
-    restartGateway: 'Restart Hermes',
+    restartNeeded: 'Webhooks are enabled. Restart Houdry to start receiving events.',
+    restartGateway: 'Restart Houdry',
     restartFailed: (detail: string) => `Hermes could not restart${detail}`,
     enabledRestarting: 'Webhooks enabled; restarting Hermes...'
   },
@@ -710,7 +710,7 @@ export const enRedesign: RedesignOverlay = {
       action: 'Quit Hermes for this agent, then inspect the file without changing it, or restore a snapshot:',
       title: 'Chat database is damaged',
       body: profiles =>
-        `Hermes can't read all of the chat history for ${profiles}. Chats missing from this list were not deleted; the file they are stored in is damaged.`
+        `Houdry can't read all of the chat history for ${profiles}. Chats missing from this list were not deleted; the file they are stored in is damaged.`
     },
     projects: {
       createdInPreviousContext:
@@ -826,7 +826,7 @@ export const enRedesign: RedesignOverlay = {
       gateway: 'Machine',
       reconnectGateway: 'Reconnect machine',
       machineSettings: 'Machines',
-      restartTitle: 'Restart Hermes on this machine?',
+      restartTitle: 'Restart Houdry on this machine?',
       switchToMachine: 'Switch to this machine',
       restartBody: 'Turns running on this machine stop. It comes back in a few seconds and reconnects on its own.'
     },
@@ -848,7 +848,7 @@ export const enRedesign: RedesignOverlay = {
     terminalGatewayRemovedBody: "The machine this terminal ran on was removed, so it can't reopen. Close this tab.",
     terminalGatewayNoShellBody: "This machine has no shell access, so this terminal can't reopen. Close this tab.",
     terminalGatewayTooOldBody:
-      "This machine's Hermes is too old for remote terminals. Update Hermes there, then open a new terminal.",
+      "This machine's Houdry is too old for remote terminals. Update Houdry there, then open a new terminal.",
     terminalGatewayUnresolvedBody:
       "Desktop couldn't load its saved machines, so this terminal can't open yet. It opens once they load."
   },
@@ -978,7 +978,7 @@ export const enRedesign: RedesignOverlay = {
     newChatsProfile: name => `New chats will use agent ${name}.`,
     setProfileFailed: 'Failed to set agent',
     resumeStrandedBody:
-      'The connection to this chat failed and automatic retries gave up. Check that Hermes is running on the machine, then try again.',
+      'The connection to this chat failed and automatic retries gave up. Check that Houdry is running on the machine, then try again.',
     poolSlotTimeoutBody:
       "Too many agents are running at once for this computer's limit. Raise the limit in Settings → Advanced, or wait for one to finish and retry.",
     sessionUnavailable: 'Chat unavailable',
@@ -1053,9 +1053,9 @@ export const enRedesign: RedesignOverlay = {
   },
   freeTier: {
     busyBody: wait =>
-      `Hermes couldn't finish signing you in because the Nous service is busy. Try again in ${wait}. Your chat is still here in the meantime.`,
+      `Houdry couldn't finish signing you in because the Nous service is busy. Try again in ${wait}. Your chat is still here in the meantime.`,
     unreachableBody:
-      "Hermes couldn't reach the Nous service to finish signing you in. Check your internet connection and try again. Your chat is still here.",
+      "Houdry couldn't reach the Nous service to finish signing you in. Check your internet connection and try again. Your chat is still here.",
     setupFailed: {
       locked: "This chat can't continue without signing in. Sign in or create a free Nous account to keep going."
     }

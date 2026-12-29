@@ -4,7 +4,7 @@ export const enNotifications = {
   intro: 'OS notifications (not in-app toasts). Per device.',
   enableAll: 'Enable notifications',
   enableAllDesc: 'Off silences every notification below.',
-  focusedHint: 'Completion alerts only fire while Hermes is in the background.',
+  focusedHint: 'Completion alerts only fire while Houdry is in the background.',
   kinds: {
     approval: {
       label: 'Approval needed',
@@ -56,12 +56,12 @@ export const enNotifications = {
     description: 'What this window tells Hermes about you being here. A phone notification plugin decides what to do with it.',
     unsupported: 'Phone notifications are not affected by activity on this backend.',
     disconnected: 'Not connected.',
-    watchingComputer: (time: string) => `While a conversation is open in this window, Hermes is told when you last used this computer. Last input ${time} ago.`,
-    watchingWindow: (time: string) => `While a conversation is open in this window, Hermes is told when you last used this window. Last input ${time} ago.`,
-    watchingWindowNoInput: 'While a conversation is open in this window, Hermes is told when you last used this window. No input seen yet.'
+    watchingComputer: (time: string) => `While a conversation is open in this window, Houdry is told when you last used this computer. Last input ${time} ago.`,
+    watchingWindow: (time: string) => `While a conversation is open in this window, Houdry is told when you last used this window. Last input ${time} ago.`,
+    watchingWindowNoInput: 'While a conversation is open in this window, Houdry is told when you last used this window. No input seen yet.'
   },
   test: 'Send test notification',
-  testTitle: 'Hermes',
+  testTitle: 'Houdry',
   testBody: 'Notifications are working.',
   testSent: 'Test sent. If nothing appears, check your OS notification permissions and Focus/Do Not Disturb.',
   testUnsupported: 'This system does not support native notifications.',

@@ -15,13 +15,13 @@ export const enPluginUpdate: PluginUpdateTranslations = {
     pickerTitle: (name: string) => `Choose a folder for ${name}`,
     pickerButton: 'Allow access',
     refusedProtected: (name: string) =>
-      `${name} cannot use that folder: it holds Hermes settings, keys or plugin data. Choose a folder that does not contain them.`,
+      `${name} cannot use that folder: it holds Houdry settings, keys or plugin data. Choose a folder that does not contain them.`,
     loadFailed: (name: string) => `Could not load the folders shared with ${name}.`
   },
   updateToPin: (sha: string) => `Update to ${sha}`,
   updateFailed: (name: string) => `Could not update ${name}`,
   updateDesktopHalfFailed: (name: string, reason: string) =>
-    `${name} was updated in Hermes, but its page in this app was not: ${reason}`,
+    `${name} was updated in Houdry, but its page in this app was not: ${reason}`,
   updated: (name: string) => `${name} updated to the current catalog pin. Restart the gateway to apply.`,
   updateConsentTitle: (name: string) => `${name} asks for more`,
   updateConsentBody: (name: string, sha: string) =>

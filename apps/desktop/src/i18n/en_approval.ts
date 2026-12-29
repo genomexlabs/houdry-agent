@@ -2,13 +2,13 @@ import type { ApprovalCopy } from './types_approval'
 
 export const enApproval: ApprovalCopy = {
   gatewayDisconnected:
-    'Hermes is offline right now. The command is still waiting for your answer (until the approval timeout). Reconnect, then send it again.',
+    'Houdry is offline right now. The command is still waiting for your answer (until the approval timeout). Reconnect, then send it again.',
   sendFailed: 'Could not send your answer',
   alreadyAnswered: 'Already answered. Your choice was not confirmed.',
   permanentUnconfirmed: 'Already answered. Permanent access was not confirmed.',
   reconnect: 'Reconnect',
   timedOutSystemLine:
-    'Approval timed out — the command was not run. Ask Hermes to try again, or raise the limit in Settings → Safety → Approval timeout.',
+    'Approval timed out — the command was not run. Ask Houdry to try again, or raise the limit in Settings → Safety → Approval timeout.',
   openSafetySettings: 'Open Safety settings',
   run: 'Run',
   command: 'Command',
@@ -32,13 +32,13 @@ export const enApproval: ApprovalCopy = {
     readOnly: 'Read only',
     readWrite: 'Read and write',
     timedOut: folder =>
-      `The request timed out — access to the folder ${folder} was not granted. Ask Hermes to try again.`,
+      `The request timed out — access to the folder ${folder} was not granted. Ask Houdry to try again.`,
     alwaysTitle: 'Always allow this folder?',
     alwaysDescription: 'The folder is added to this profile’s sandbox. Hermes won’t ask again for it in any chat.'
   },
   network: {
     title: 'Website access',
-    timedOut: site => `The request timed out — access to ${site} was not granted. Ask Hermes to try again.`,
+    timedOut: site => `The request timed out — access to ${site} was not granted. Ask Houdry to try again.`,
     alwaysTitle: 'Always allow this site?',
     alwaysDescription: 'The site is added to this profile’s allowed sites. Hermes won’t ask again for it in any chat.'
   },
@@ -52,7 +52,7 @@ export const enApproval: ApprovalCopy = {
     undoable: 'Can be undone.',
     notUndoable: 'Can’t be undone.',
     recipientsUnread: 'recipients not read by Hermes',
-    undoUnknown: 'Hermes can’t tell whether this can be undone.',
+    undoUnknown: 'Houdry can’t tell whether this can be undone.',
     unread: 'Not read by Hermes'
   },
   device: {
@@ -77,10 +77,10 @@ export const enApproval: ApprovalCopy = {
     alwaysDescription:
       'Jobs Hermes suggests that only message you will save without asking first. Jobs that post anywhere else, and every change to a job, still ask. To be asked again, remove cron_create from command_allowlist in config.yaml.',
     timedOutSystemLine:
-      'Approval timed out — the job was not created. Ask Hermes to try again, or raise the limit in Settings → Safety → Approval timeout.',
+      'Approval timed out — the job was not created. Ask Houdry to try again, or raise the limit in Settings → Safety → Approval timeout.',
     editTitle: 'Change this job?',
     editTimedOutSystemLine:
-      'Approval timed out — the job was not changed. Ask Hermes to try again, or raise the limit in Settings → Safety → Approval timeout.',
+      'Approval timed out — the job was not changed. Ask Houdry to try again, or raise the limit in Settings → Safety → Approval timeout.',
     batchTitle: 'Schedule these jobs?',
     batchSelected: (kept: number, total: number) => `${kept} of ${total} selected`,
     batchNone: 'Select at least one job to allow',
@@ -104,7 +104,7 @@ export const enApproval: ApprovalCopy = {
     device: 'Your computer',
     availabilityLabel: 'Available',
     availability: { verified: 'Verified now', configured: 'Configured, not checked yet', unavailable: 'Unavailable', unknown: 'Unknown' },
-    unavailableNotice: 'Unavailable right now. This command will not run, and Hermes will not run it anywhere else instead.',
+    unavailableNotice: 'Unavailable right now. This command will not run, and Houdry will not run it anywhere else instead.',
     filesLabel: 'Files',
     files: { host: 'That entire host', device: 'Your whole computer', unknown: 'Not reported' },
     filesNone: 'No folders mounted',

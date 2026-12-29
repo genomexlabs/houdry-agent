@@ -41,7 +41,7 @@ export const enPromptCache: PromptCacheCopy = {
     expired: "cache had expired",
     upstream_changed: "another upstream served it",
     scope_changed: "cache scope changed",
-    unexplained: "no change found on Hermes' side",
+    unexplained: "no change found on Houdry's side",
   },
   missConfidence: {
     expected: "expected",

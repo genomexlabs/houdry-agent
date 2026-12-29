@@ -67,7 +67,7 @@ export const enCatalog: CatalogTranslations = {
   retry: 'Try again',
   more: 'Show more',
   pinned: 'Reviewed commit',
-  snapshotHint: 'From the Hermes catalog. Browsing never contacts source repositories.',
+  snapshotHint: 'From the Houdry catalog. Browsing never contacts source repositories.',
   installHint: 'Review the source before installing. Changes apply to new sessions.',
   results: (count: number) => `${count.toLocaleString()} result${count === 1 ? '' : 's'}`,
   back: 'Back to results',
@@ -86,7 +86,7 @@ export const enCatalog: CatalogTranslations = {
   discoverKind: (kind: string) => `Discover ${kind}`,
   developer: {
     heading: 'Developer Mode',
-    title: 'Build for Hermes',
+    title: 'Build for Houdry',
     pitch: 'Built a tool, connector, plugin, or Mod?',
     pitchFollowUp: 'Want to but don’t know how?',
     submit: 'Submit Mod',

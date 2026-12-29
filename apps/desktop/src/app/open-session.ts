@@ -16,8 +16,8 @@
  */
 import type { WorkspaceMode } from '@/contrib/types'
 import { clearStaleBrowserProfileSearch, sessionRouteOwnerForWindow } from '@/lib/browser-session-url'
+import { setGlobalNavCollapsed } from '@/store/global-nav'
 import { primaryConnectionForProfile } from '@/store/gateway-shared-route'
-import { setSidebarOpen } from '@/store/layout'
 import { normalizeProfileKey } from '@/store/profile'
 import {
   $activeSessionId,
@@ -302,7 +302,7 @@ export function openSession(
       reuseBlankDraftTile(storedSessionId, workspaceScope)
     ) {
       noteSessionVisit(navigate, storedSessionId, workspaceScope, { before: focusBefore, focused: 'tile' })
-      setSidebarOpen(false)
+      setGlobalNavCollapsed(true)
 
       return
     }
@@ -311,7 +311,7 @@ export function openSession(
 
     focusOpenSession(storedSessionId, workspaceScope)
     noteSessionVisit(navigate, storedSessionId, workspaceScope, { before: focusBefore, focused: 'tile' })
-    setSidebarOpen(false)
+    setGlobalNavCollapsed(true)
 
     return
   }
@@ -331,7 +331,7 @@ export function openSession(
     !focused || focused === 'main'
   )
 
-  setSidebarOpen(false)
+  setGlobalNavCollapsed(true)
 
   // The target may also be the chat MAIN already holds — a Bot Mode roster
   // click whose owner lost its tile (closing main promoted a neighbour tile

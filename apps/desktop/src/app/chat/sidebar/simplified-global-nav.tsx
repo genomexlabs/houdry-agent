@@ -45,7 +45,7 @@ import {
 import { recordIaAction } from '@/store/ia-metrics'
 import type { IaAction } from '@/store/ia-metrics-contract'
 import { $inboxAvailable, $inboxUnreadCount } from '@/store/inbox'
-import { $sidebarOpen, toggleSidebarOpen } from '@/store/layout'
+import { $sidebarOpen, setSidebarOpen, toggleSidebarOpen } from '@/store/layout'
 import { $selectedStoredSessionId } from '@/store/session'
 import { $focusedSessionIsTile } from '@/store/session-focus'
 import { applySidebarNavPrefs, SIDEBAR_NAV_PREFS_AREA } from '@/store/sidebar-nav'
@@ -115,7 +115,18 @@ function usePanelToggle(): (area: string, active: boolean) => null | PanelToggle
     if (area === 'chat') {
       const shown = wide ? sidebarOpen : sheet === 'sessions'
 
-      return { shown, toggle: toggleSidebarOpen, label: shown ? copy.hideChats : copy.showChats }
+      return {
+        shown,
+        toggle: () => {
+          setGlobalNavCollapsed(true)
+          if (!shown) {
+            setSidebarOpen(true)
+          } else {
+            toggleSidebarOpen()
+          }
+        },
+        label: shown ? copy.hideChats : copy.showChats
+      }
     }
 
     if (!PANEL_AREAS.has(area) || !pageHasSidebar) {

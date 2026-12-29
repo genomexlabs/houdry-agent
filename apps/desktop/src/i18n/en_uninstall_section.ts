@@ -24,13 +24,13 @@ export const enUninstallSection: UninstallSectionTranslations = {
     },
     lite: {
       title: 'Uninstall GUI + agent, keep my data',
-      description: 'Remove the app and the Hermes agent, but keep config, chats, and secrets for a future reinstall.',
-      consequence: 'the Chat GUI and the Hermes agent (config, chats, and secrets are kept)'
+      description: 'Remove the app and the Houdry agent, but keep config, chats, and secrets for a future reinstall.',
+      consequence: 'the Chat GUI and the Houdry agent (config, chats, and secrets are kept)'
     },
     full: {
       title: 'Uninstall everything',
       description: 'Remove the app, the agent, and all user data — config, chats, scheduled jobs, secrets, logs.',
-      consequence: 'EVERYTHING — the Chat GUI, the Hermes agent, and all of your config, chats, secrets, and logs'
+      consequence: 'EVERYTHING — the Chat GUI, the Houdry agent, and all of your config, chats, secrets, and logs'
     }
   }
 }
