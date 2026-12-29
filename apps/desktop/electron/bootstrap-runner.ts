@@ -771,10 +771,20 @@ async function runStage({
         '--stage',
         stage.name,
         '--non-interactive',
+        '--skip-browser',
+        '--skip-computer-use',
         '--json',
         ...buildPosixPinArgs({ installStamp, activeRoot, hermesHome, pinCommit })
       ]
-    : ['-Stage', stage.name, '-NonInteractive', '-Json', ...buildPinArgs(installStamp, { pinCommit })]
+    : [
+        '-Stage',
+        stage.name,
+        '-NonInteractive',
+        '-SkipBrowser',
+        '-SkipComputerUse',
+        '-Json',
+        ...buildPinArgs(installStamp, { pinCommit })
+      ]
 
   const result = await (isPosix ? spawnBash : spawnPowerShell)(scriptPath, args, {
     emit,
