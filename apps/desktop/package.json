@@ -1,13 +1,13 @@
 {
-  "name": "hermes",
-  "productName": "Hermes",
+  "name": "houdry-agent",
+  "productName": "Houdry Agent",
   "private": true,
-  "version": "0.0.0",
-  "description": "Native desktop shell for Hermes Agent.",
-  "author": "Nous Research",
+  "version": "0.21.0",
+  "description": "Native desktop shell for Houdry Agent (built on Hermes Agent by Nous Research, MIT).",
+  "author": "genomexlabs",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/NousResearch/hermes-agent.git"
+    "url": "git+https://github.com/genomexlabs/houdry-agent.git"
   },
   "type": "module",
   "main": "dist/electron-main.mjs",
