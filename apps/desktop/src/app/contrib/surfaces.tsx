@@ -57,6 +57,7 @@ import { type SetStatusbarItemGroup, StatusbarControls } from '../shell/statusba
 
 import { latestChatActions, latestSidebarActions } from './latest-actions'
 import { setStatusbarItemGroup, useStatusbarContributions } from './panes'
+import { DevicesView } from '../devices'
 import { useStatusRequester } from './status-requester'
 import type { SidebarActions, WiringActions } from './types'
 
@@ -324,6 +325,7 @@ export const ChatRoutesSurface = memo(function ChatRoutesSurface({ actions }: { 
         element={page(<ArtifactsView setStatusbarItemGroup={setStatusbarItemGroup} />, 'library')}
         path="artifacts"
       />
+      <Route element={page(<DevicesView />, 'page')} path="devices" />
       <Route element={page(<InboxView />, 'page')} path="inbox" />
       <Route element={page(<DesignSystemView />, 'page')} path="design-system" />
       <Route element={null} path="agents" />

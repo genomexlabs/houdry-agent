@@ -26,6 +26,7 @@ export const CAPABILITIES_ROUTE = '/capabilities'
 export const MESSAGING_ROUTE = '/messaging'
 export const WEBHOOKS_ROUTE = '/webhooks'
 export const ARTIFACTS_ROUTE = '/artifacts'
+export const DEVICES_ROUTE = '/devices'
 export const CRON_ROUTE = '/cron'
 export const INBOX_ROUTE = '/inbox'
 export const PROFILES_ROUTE = '/profiles'
@@ -42,6 +43,7 @@ export type AppView =
   | 'command-center'
   | 'connections'
   | 'cron'
+  | 'devices'
   | 'design-system'
   // A contributed (plugin) full page at its own route — NOT chat. Without this
   // distinction contributed paths fell through appViewForPath's 'chat' default,
@@ -63,6 +65,7 @@ export type AppRouteId =
   | 'command-center'
   | 'connections'
   | 'cron'
+  | 'devices'
   | 'design-system'
   | 'inbox'
   | 'messaging'
@@ -88,6 +91,7 @@ export const APP_ROUTES = [
   { id: 'messaging', path: MESSAGING_ROUTE, view: 'messaging' },
   { id: 'webhooks', path: WEBHOOKS_ROUTE, view: 'webhooks' },
   { id: 'artifacts', path: ARTIFACTS_ROUTE, view: 'artifacts' },
+  { id: 'devices', path: DEVICES_ROUTE, view: 'devices' },
   { id: 'cron', path: CRON_ROUTE, view: 'cron' },
   { id: 'inbox', path: INBOX_ROUTE, view: 'inbox' },
   { id: 'profiles', path: PROFILES_ROUTE, view: 'profiles' },

@@ -512,7 +512,89 @@ export const slateTheme: DesktopTheme = {
   }
 }
 
+// ---------------------------------------------------------------------------
+// Frictioneer design system themes (canonical Houdry Agent look)
+// ---------------------------------------------------------------------------
+
+export const obsidianCobaltTheme: DesktopTheme = {
+  name: 'obsidian-cobalt',
+  label: 'Obsidian Cobalt',
+  description: 'Frictioneer signature dark chrome with deep teal accent',
+  colors: {
+    background: '#f5f6f8', foreground: '#111215', card: '#ffffff', cardForeground: '#111215',
+    muted: '#eceef2', mutedForeground: '#5c5f68', popover: '#ffffff', popoverForeground: '#111215',
+    primary: '#2b948b', primaryForeground: '#ffffff', secondary: '#e3f2f0', secondaryForeground: '#111215',
+    accent: '#e3f2f0', accentForeground: '#111215', border: '#d6d9e0', input: '#ffffff', ring: '#2b948b',
+    midground: '#2b948b', midgroundForeground: '#ffffff', composerRing: '#2b948b',
+    destructive: '#dc2626', destructiveForeground: '#ffffff',
+    sidebarBackground: '#eceef2', sidebarBorder: '#d6d9e0', userBubble: '#e3f2f0', userBubbleBorder: '#b8dfd9'
+  },
+  darkColors: {
+    background: '#131314', foreground: '#ececef', card: '#18191b', cardForeground: '#ececef',
+    muted: '#202124', mutedForeground: '#9898a0', popover: '#17181a', popoverForeground: '#ececef',
+    primary: '#2b948b', primaryForeground: '#ffffff', secondary: '#1d2b2a', secondaryForeground: '#ececef',
+    accent: '#202124', accentForeground: '#ececef', border: 'rgba(255, 255, 255, 0.08)', input: '#17181a',
+    ring: '#2b948b', midground: '#34a89e', midgroundForeground: '#0a0a0b', composerRing: '#2b948b',
+    destructive: '#ef4444', destructiveForeground: '#ffffff',
+    sidebarBackground: '#0a0a0b', sidebarBorder: 'rgba(255, 255, 255, 0.068)',
+    userBubble: '#1b1c22', userBubbleBorder: 'rgba(255, 255, 255, 0.11)'
+  }
+}
+
+export const midnightGraphiteTheme: DesktopTheme = {
+  name: 'midnight-graphite', label: 'Midnight Graphite',
+  description: 'Frictioneer deep slate chrome with sky-blue accent',
+  colors: obsidianCobaltTheme.colors,
+  darkColors: {
+    ...obsidianCobaltTheme.darkColors!,
+    background: '#0e1014', card: '#15181f', muted: '#1d212b', popover: '#13161c',
+    primary: '#38bdf8', primaryForeground: '#08090b', ring: '#38bdf8', midground: '#56c9fa',
+    composerRing: '#38bdf8', sidebarBackground: '#08090b'
+  }
+}
+
+export const amberForgeTheme: DesktopTheme = {
+  name: 'amber-forge', label: 'Amber Forge',
+  description: 'Frictioneer warm industrial chrome with amber accent',
+  colors: obsidianCobaltTheme.colors,
+  darkColors: {
+    ...obsidianCobaltTheme.darkColors!,
+    background: '#12110f', card: '#1a1815', muted: '#23201c', popover: '#171512',
+    primary: '#f59e0b', primaryForeground: '#0b0a09', ring: '#f59e0b', midground: '#fbbf24',
+    composerRing: '#f59e0b', sidebarBackground: '#0b0a09'
+  }
+}
+
+export const emeraldMatrixTheme: DesktopTheme = {
+  name: 'emerald-matrix', label: 'Emerald Matrix',
+  description: 'Frictioneer crisp obsidian-green chrome with emerald accent',
+  colors: obsidianCobaltTheme.colors,
+  darkColors: {
+    ...obsidianCobaltTheme.darkColors!,
+    background: '#0d1310', card: '#131c18', muted: '#1a2620', popover: '#111915',
+    primary: '#10b981', primaryForeground: '#070b09', ring: '#10b981', midground: '#34d399',
+    composerRing: '#10b981', sidebarBackground: '#070b09'
+  }
+}
+
+export const violetNebulaTheme: DesktopTheme = {
+  name: 'violet-nebula', label: 'Violet Nebula',
+  description: 'Frictioneer twilight dark chrome with violet accent',
+  colors: obsidianCobaltTheme.colors,
+  darkColors: {
+    ...obsidianCobaltTheme.darkColors!,
+    background: '#111018', card: '#181622', muted: '#211e2e', popover: '#16141f',
+    primary: '#8b5cf6', primaryForeground: '#ffffff', ring: '#8b5cf6', midground: '#a78bfa',
+    composerRing: '#8b5cf6', sidebarBackground: '#0a090e'
+  }
+}
+
 export const BUILTIN_THEMES: Record<string, DesktopTheme> = {
+  'obsidian-cobalt': obsidianCobaltTheme,
+  'midnight-graphite': midnightGraphiteTheme,
+  'amber-forge': amberForgeTheme,
+  'emerald-matrix': emeraldMatrixTheme,
+  'violet-nebula': violetNebulaTheme,
   portal: portalTheme,
   nous: nousTheme,
   github: githubTheme,
@@ -532,10 +614,10 @@ export const BUILTIN_THEMES: Record<string, DesktopTheme> = {
 export const BUILTIN_THEME_LIST = Object.values(BUILTIN_THEMES)
 
 /** Skin used when nothing is persisted or the persisted name is retired. */
-export const DEFAULT_SKIN_NAME = 'nous'
+export const DEFAULT_SKIN_NAME = 'obsidian-cobalt'
 
-/** The redesigned shell's out-of-the-box skin: its Figma palette. */
-export const PORTAL_SKIN_NAME = 'portal'
+/** The redesigned shell's out-of-the-box skin: Frictioneer obsidian-cobalt. */
+export const PORTAL_SKIN_NAME = 'obsidian-cobalt'
 
 /** The skin a window paints without an explicit pick. The default follows the
  *  shell, so flipping the redesign repaints an unchosen skin and leaves a chosen
