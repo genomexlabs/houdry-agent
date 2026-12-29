@@ -3,7 +3,7 @@ import type { TranslationOverrides } from './define-locale'
 // The boot screen's copy, composed by ru.ts.
 export const ruBoot = {
   boot: {
-    ready: 'Hermes Desktop готов',
+    ready: 'Houdry Agent готов',
     loadingDesktopHeadline: 'Загрузка десктопного приложения…',
     loadingSubtitle: 'Оно откроется здесь, как только ваш агент будет готов. Это может занять некоторое время.',
     desktopBootFailedWithMessage: message => `Не удалось запустить приложение: ${message}`,
@@ -13,7 +13,7 @@ export const ruBoot = {
       loadingSessions: 'Загрузка последних сеансов',
       retryingRemoteBackend: 'Переподключение к удалённому бэкенду Hermes…',
       startingDesktopConnection: 'Запуск подключения приложения',
-      startingHermesDesktop: 'Запуск Hermes Desktop…'
+      startingHermesDesktop: 'Запуск Houdry Agent…'
     },
     // Тексты запуска Webapp: вкладка браузера не называет десктопное приложение (lib/boot-copy).
     webapp: {

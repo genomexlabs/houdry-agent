@@ -249,7 +249,7 @@ export const zhRedesign: RedesignOverlay = {
       unavailableTitle: '机器设置不可用',
       unavailableDesc: '桌面 IPC 桥未暴露机器设置。',
       webappHostDesc:
-        'Webapp 始终运行在提供它的机器上。下方已保存的连接是这台机器的列表，与 Hermes Desktop 应用共享；其他机器通过这台机器访问。',
+        'Webapp 始终运行在提供它的机器上。下方已保存的连接是这台机器的列表，与 Houdry Agent 应用共享；其他机器通过这台机器访问。',
       webappOauthPaste: {
         description: '如果登录标签页停在无法打开的地址（此浏览器不在连接的机器上），请将该地址粘贴到这里。'
       },
@@ -760,7 +760,7 @@ export const zhRedesign: RedesignOverlay = {
   install: {
     setupChoiceDesc: '将此应用连接到已运行 Hermes 的机器，或在这台电脑上本地安装 Hermes。',
     setupChoiceDescLocal: '在这台电脑上安装 Hermes，或连接到已运行 Hermes 的机器。',
-    remoteSetupDesc: '输入机器 URL。Hermes Desktop 会检测需要令牌还是浏览器登录。',
+    remoteSetupDesc: '输入机器 URL。Houdry Agent 会检测需要令牌还是浏览器登录。',
     remoteUrlTitle: '机器 URL',
     remoteUrlDesc: '使用 Hermes 机器的基础 URL；远程地址请包含 https://。',
     probing: '正在检测机器认证方式...',

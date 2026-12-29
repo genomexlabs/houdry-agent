@@ -3,7 +3,7 @@ import type { TranslationOverrides } from './define-locale'
 // The boot screen's copy, composed by ja.ts.
 export const jaBoot = {
   boot: {
-    ready: 'Hermes Desktop の準備ができました',
+    ready: 'Houdry Agent の準備ができました',
     loadingDesktopHeadline: 'デスクトップアプリを読み込み中…',
     loadingSubtitle: 'エージェントの準備ができ次第、ここに表示されます。少し時間がかかることがあります。',
     desktopBootFailedWithMessage: message => `デスクトップの起動に失敗しました: ${message}`,
@@ -13,7 +13,7 @@ export const jaBoot = {
       loadingSessions: '最近のセッションを読み込み中',
       retryingRemoteBackend: 'リモート Hermes バックエンドに再接続中…',
       startingDesktopConnection: 'デスクトップ接続を開始中',
-      startingHermesDesktop: 'Hermes Desktop を起動中…'
+      startingHermesDesktop: 'Houdry Agent を起動中…'
     },
     // Webapp の起動時テキスト：ブラウザータブはデスクトップアプリを名乗らない（lib/boot-copy）。
     webapp: {

@@ -46,13 +46,13 @@ const en: BotsWording = {
     metadataLoadFailed: 'Could not load agent metadata',
     newChatWith: 'New chat with this agent',
     newTitle: 'New agent',
-    openAnotherChatUnsupported: 'Update Hermes Desktop to open another agent chat.',
+    openAnotherChatUnsupported: 'Update Houdry Agent to open another agent chat.',
     openBotChat: 'Open agent chat',
     openBotChatInNewTab: 'Open agent chat in new tab',
     openGateways: 'Open Machines',
     openNeedsUpdateTitle: 'This agent lives on an older Hermes',
     openUnreachableTitle: 'Hermes couldn’t reach the computer this agent runs on',
-    remoteConnectionsUnsupported: 'Update Hermes Desktop to chat with agents on other connections.'
+    remoteConnectionsUnsupported: 'Update Houdry Agent to chat with agents on other connections.'
   },
   canonical: {
     roomDisbanded: 'Group chat deleted',
@@ -245,7 +245,7 @@ const en: BotsWording = {
       'Agent screens need a secure connection. Open the Webapp over HTTPS, or through an SSH tunnel to 127.0.0.1, to view this one.',
     noPackageManager: 'No supported package manager (apt, dnf, pacman) was found on the machine.',
     notInstalledBody: 'The machine needs TigerVNC and the Xfce core to give this agent a screen. Run on the machine:',
-    openNeedsUpdate: 'Update Hermes Desktop to open agent screens.',
+    openNeedsUpdate: 'Update Houdry Agent to open agent screens.',
     portalUnavailable: 'Update the agent’s Hermes to use Screen',
     portalWatching: 'Live · agent in control',
     stoppedBody: 'Start this agent’s desktop to watch what it does and take over when it needs you.',
@@ -285,13 +285,13 @@ const ja: BotsWording = {
     metadataLoadFailed: 'エージェントのメタデータを読み込めませんでした',
     newChatWith: 'このエージェントと新しいチャット',
     newTitle: '新しいエージェント',
-    openAnotherChatUnsupported: '別のエージェントチャットを開くには Hermes Desktop を更新してください。',
+    openAnotherChatUnsupported: '別のエージェントチャットを開くには Houdry Agent を更新してください。',
     openBotChat: 'エージェントチャットを開く',
     openBotChatInNewTab: 'エージェントチャットを新しいタブで開く',
     openGateways: 'マシンを開く',
     openNeedsUpdateTitle: 'このエージェントは古い Hermes 上で動いています',
     openUnreachableTitle: 'このエージェントが動いているコンピューターに Hermes が接続できませんでした',
-    remoteConnectionsUnsupported: '他の接続上のエージェントとチャットするには Hermes Desktop を更新してください。'
+    remoteConnectionsUnsupported: '他の接続上のエージェントとチャットするには Houdry Agent を更新してください。'
   },
   canonical: {
     roomDisbanded: 'グループチャットが削除されました',
@@ -487,7 +487,7 @@ const ja: BotsWording = {
       'エージェントの画面には安全な接続が必要です。表示するには、Webapp を HTTPS か 127.0.0.1 への SSH トンネル経由で開いてください。',
     noPackageManager: 'マシンに対応するパッケージマネージャー (apt, dnf, pacman) が見つかりません。',
     notInstalledBody: 'このエージェントに画面を与えるには、マシンに TigerVNC と Xfce コアが必要です。マシンで実行:',
-    openNeedsUpdate: 'エージェントの画面を開くには Hermes Desktop を更新してください。',
+    openNeedsUpdate: 'エージェントの画面を開くには Houdry Agent を更新してください。',
     portalUnavailable: 'Screen を使うにはエージェントの Hermes を更新してください',
     portalWatching: 'ライブ · エージェントが操作中',
     stoppedBody: 'このエージェントのデスクトップを起動すると、動作を見守り、必要なときに操作を引き継げます。',
@@ -527,13 +527,13 @@ const zh: BotsWording = {
     metadataLoadFailed: '无法加载智能体元数据',
     newChatWith: '与此智能体开新聊天',
     newTitle: '新建智能体',
-    openAnotherChatUnsupported: '请更新 Hermes Desktop 以打开另一个智能体聊天。',
+    openAnotherChatUnsupported: '请更新 Houdry Agent 以打开另一个智能体聊天。',
     openBotChat: '打开智能体聊天',
     openBotChatInNewTab: '在新标签页中打开智能体聊天',
     openGateways: '打开机器',
     openNeedsUpdateTitle: '这个智能体运行在较旧的 Hermes 上',
     openUnreachableTitle: 'Hermes 无法连接到运行这个智能体的电脑',
-    remoteConnectionsUnsupported: '请更新 Hermes Desktop 以与其他连接上的智能体聊天。'
+    remoteConnectionsUnsupported: '请更新 Houdry Agent 以与其他连接上的智能体聊天。'
   },
   canonical: {
     roomDisbanded: '群聊已删除',
@@ -700,7 +700,7 @@ const zh: BotsWording = {
     needsHttps: '智能体屏幕需要安全连接。请通过 HTTPS 或到 127.0.0.1 的 SSH 隧道打开 Webapp 后查看。',
     noPackageManager: '机器上未找到受支持的包管理器（apt、dnf、pacman）。',
     notInstalledBody: '机器需要 TigerVNC 和 Xfce 核心组件才能为此智能体提供屏幕。在机器上运行:',
-    openNeedsUpdate: '更新 Hermes Desktop 以打开智能体屏幕。',
+    openNeedsUpdate: '更新 Houdry Agent 以打开智能体屏幕。',
     portalUnavailable: '更新智能体的 Hermes 以使用屏幕',
     portalWatching: '直播 · 智能体控制中',
     stoppedBody: '启动此智能体的桌面，观看它的操作，并在需要时接管。',
@@ -736,13 +736,13 @@ const zhHant: BotsWording = {
     metadataLoadFailed: '無法載入智慧體中繼資料',
     newChatWith: '與此智慧體開新聊天',
     newTitle: '新增智慧體',
-    openAnotherChatUnsupported: '請更新 Hermes Desktop 以開啟另一個智慧體聊天。',
+    openAnotherChatUnsupported: '請更新 Houdry Agent 以開啟另一個智慧體聊天。',
     openBotChat: '開啟智慧體聊天',
     openBotChatInNewTab: '在新分頁中開啟智慧體聊天',
     openGateways: '開啟機器',
     openNeedsUpdateTitle: '這個智慧體運行在較舊的 Hermes 上',
     openUnreachableTitle: 'Hermes 無法連線到運行這個智慧體的電腦',
-    remoteConnectionsUnsupported: '請更新 Hermes Desktop 以與其他連線上的智慧體聊天。'
+    remoteConnectionsUnsupported: '請更新 Houdry Agent 以與其他連線上的智慧體聊天。'
   },
   canonical: {
     roomDisbanded: '群組聊天已刪除',
@@ -917,7 +917,7 @@ const zhHant: BotsWording = {
     needsHttps: '智慧體螢幕需要安全連線。請透過 HTTPS 或到 127.0.0.1 的 SSH 通道開啟 Webapp 後檢視。',
     noPackageManager: '機器上找不到受支援的套件管理器（apt、dnf、pacman）。',
     notInstalledBody: '機器需要 TigerVNC 與 Xfce 核心元件才能為此智慧體提供螢幕。在機器上執行:',
-    openNeedsUpdate: '更新 Hermes Desktop 以開啟智慧體螢幕。',
+    openNeedsUpdate: '更新 Houdry Agent 以開啟智慧體螢幕。',
     portalUnavailable: '更新智慧體的 Hermes 以使用螢幕',
     portalWatching: '直播 · 智慧體控制中',
     stoppedBody: '啟動此智慧體的桌面，觀看它的操作，並在需要時接手。',

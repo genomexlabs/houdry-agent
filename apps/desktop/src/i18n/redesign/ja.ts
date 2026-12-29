@@ -143,7 +143,7 @@ export const jaRedesign: RedesignOverlay = {
       unavailableTitle: 'マシン設定は利用できません',
       unavailableDesc: 'デスクトップ IPC ブリッジはマシン設定を公開していません。',
       webappHostDesc:
-        'Webapp は常にそれを配信する Hermes マシン上で動作します。下の保存済み接続はこのマシンの一覧で、Hermes Desktop アプリと共有されます。他のマシンにはこのマシン経由で接続します。',
+        'Webapp は常にそれを配信する Hermes マシン上で動作します。下の保存済み接続はこのマシンの一覧で、Houdry Agent アプリと共有されます。他のマシンにはこのマシン経由で接続します。',
       webappOauthPaste: {
         description:
           'サインインのタブが読み込めないアドレスで止まった場合（このブラウザが接続先のマシン上にない場合）、そのアドレスをここに貼り付けてください。'
@@ -166,7 +166,7 @@ export const jaRedesign: RedesignOverlay = {
       },
       title: 'マシン接続',
       intro:
-        'Hermes Desktop はデフォルトでこのマシン上の Hermes に接続します。別のマシンや信頼できるプロキシの背後で動作する Hermes を使用する場合は、リモートマシンに接続してください。マシンへの接続はこの端末の設定として保存され、エージェントは接続先のマシンから検出されます。',
+        'Houdry Agent はデフォルトでこのマシン上の Hermes に接続します。別のマシンや信頼できるプロキシの背後で動作する Hermes を使用する場合は、リモートマシンに接続してください。マシンへの接続はこの端末の設定として保存され、エージェントは接続先のマシンから検出されます。',
       localTitle: 'ローカルマシン',
       localDesc: 'このコンピューターで動く Hermes。',
       cloudDesc: 'ホスティング済み。インストール不要。',
@@ -588,7 +588,7 @@ export const jaRedesign: RedesignOverlay = {
     setupChoiceDesc:
       'Hermes がすでに動作しているマシンに接続するか、このコンピューターに Hermes をローカルインストールします。',
     remoteSetupDesc:
-      'マシン URL を入力してください。Hermes Desktop がトークンとブラウザーサインインのどちらが必要かを検出します。',
+      'マシン URL を入力してください。Houdry Agent がトークンとブラウザーサインインのどちらが必要かを検出します。',
     remoteUrlTitle: 'マシン URL',
     remoteUrlDesc: 'Hermes マシンのベース URL を使用します。リモートの場合は https:// を含めてください。',
     probing: 'マシン認証方式を検出中...',

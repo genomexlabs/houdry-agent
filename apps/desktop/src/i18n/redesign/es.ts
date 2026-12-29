@@ -247,7 +247,7 @@ export const esRedesign: RedesignOverlay = {
       loading: 'Cargando ajustes de la máquina...',
       unavailableTitle: 'Ajustes de la máquina no disponibles',
       webappHostDesc:
-        'La Webapp siempre se ejecuta en la máquina que la sirve. Las conexiones guardadas de abajo son la lista de esta máquina, compartida con la app Hermes Desktop; las demás máquinas se alcanzan a través de esta.',
+        'La Webapp siempre se ejecuta en la máquina que la sirve. Las conexiones guardadas de abajo son la lista de esta máquina, compartida con la app Houdry Agent; las demás máquinas se alcanzan a través de esta.',
       webappOauthPaste: {
         description:
           'Si la pestaña de inicio de sesión terminó en una dirección que no carga (este navegador no está en la máquina que ejecuta Hermes), pega esa dirección aquí.'
@@ -754,7 +754,7 @@ export const esRedesign: RedesignOverlay = {
     setupChoiceDesc:
       'Conecta esta app con una máquina que ya ejecute Hermes o instala Hermes localmente en este equipo.',
     remoteSetupDesc:
-      'Introduce la URL de tu máquina. Hermes Desktop detectará si necesita un token o iniciar sesión en el navegador.',
+      'Introduce la URL de tu máquina. Houdry Agent detectará si necesita un token o iniciar sesión en el navegador.',
     remoteUrlTitle: 'URL de la máquina',
     remoteUrlDesc: 'Usa la URL base de Hermes en la máquina e incluye https:// si es remota.',
     probing: 'Detectando la autenticación de la máquina…',

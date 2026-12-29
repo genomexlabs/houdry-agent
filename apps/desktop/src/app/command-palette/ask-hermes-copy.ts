@@ -15,7 +15,7 @@ export interface AskHermesCopy {
 
 const copy: Record<BundledLocale, AskHermesCopy> = {
   en: {
-    row: text => `Ask Hermes: “${text}”`,
+    row: text => `Ask Houdry: “${text}”`,
     waiting: 'Hermes is still connecting. Your question is sent as soon as it is ready.',
     notSent: 'Your question was not sent.',
     keptInChat: 'Your question was not sent. It is waiting in the message box.'

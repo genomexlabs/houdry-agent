@@ -772,7 +772,7 @@ export const deRedesign: RedesignOverlay = {
     setupChoiceDesc:
       'Verbinden Sie diese App mit einem Rechner, auf dem Hermes bereits läuft, oder installieren Sie Hermes lokal auf diesem Computer.',
     remoteSetupDesc:
-      'Geben Sie die URL Ihres Rechners ein. Hermes Desktop erkennt, ob ein Token oder eine Browser-Anmeldung nötig ist.',
+      'Geben Sie die URL Ihres Rechners ein. Houdry Agent erkennt, ob ein Token oder eine Browser-Anmeldung nötig ist.',
     remoteUrlTitle: 'Rechner-URL',
     remoteUrlDesc:
       'Verwenden Sie die Basis-URL von Hermes auf dem Rechner, bei Remote-Rechnern einschließlich https://.',

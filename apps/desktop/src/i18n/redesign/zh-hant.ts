@@ -195,7 +195,7 @@ export const zhHantRedesign: RedesignOverlay = {
       unavailableTitle: '機器設定不可用',
       unavailableDesc: '桌面 IPC 橋接器未公開機器設定。',
       webappHostDesc:
-        'Webapp 一律在提供它的機器上執行。下方已儲存的連線是這台機器的清單，與 Hermes Desktop 應用程式共用；其他機器透過這台機器連線。',
+        'Webapp 一律在提供它的機器上執行。下方已儲存的連線是這台機器的清單，與 Houdry Agent 應用程式共用；其他機器透過這台機器連線。',
       webappOauthPaste: {
         description: '如果登入分頁停在無法開啟的位址（此瀏覽器不在連線的機器上），請將該位址貼到這裡。'
       },
@@ -705,7 +705,7 @@ export const zhHantRedesign: RedesignOverlay = {
   },
   install: {
     setupChoiceDesc: '將此應用程式連線至已執行 Hermes 的機器，或在這台電腦上本機安裝 Hermes。',
-    remoteSetupDesc: '輸入機器 URL。Hermes Desktop 會偵測需要權杖還是瀏覽器登入。',
+    remoteSetupDesc: '輸入機器 URL。Houdry Agent 會偵測需要權杖還是瀏覽器登入。',
     remoteUrlTitle: '機器 URL',
     remoteUrlDesc: '使用 Hermes 機器的基礎 URL；遠端位址請包含 https://。',
     probing: '正在偵測機器驗證方式...',

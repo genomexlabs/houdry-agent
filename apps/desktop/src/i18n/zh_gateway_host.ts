@@ -6,7 +6,7 @@ export const zhGatewayHost: GatewayHostTranslations = {
   unavailableDesc: '桌面 IPC 桥未暴露网关设置。',
   webappHostTitle: 'Hermes 主机',
   webappHostDesc:
-    'Webapp 始终运行在提供它的 Hermes 主机上。下方已保存的连接是这台机器的列表，与 Hermes Desktop 应用共享；其他网关通过此主机访问。',
+    'Webapp 始终运行在提供它的 Hermes 主机上。下方已保存的连接是这台机器的列表，与 Houdry Agent 应用共享；其他网关通过此主机访问。',
   useTokenInstead: '改用会话 token',
   signInInstead: '改为登录',
   webappOauthPaste: {

@@ -291,7 +291,7 @@ export const frRedesign: RedesignOverlay = {
       unavailableTitle: 'Paramètres de la machine indisponibles',
       unavailableDesc: "Le pont IPC du desktop n'expose pas les paramètres de l’ordinateur.",
       webappHostDesc:
-        'La Webapp s’exécute toujours sur la machine qui la sert. Les connexions enregistrées ci-dessous sont la liste de cette machine, partagée avec l’app Hermes Desktop ; les autres machines sont accessibles via celle-ci.',
+        'La Webapp s’exécute toujours sur la machine qui la sert. Les connexions enregistrées ci-dessous sont la liste de cette machine, partagée avec l’app Houdry Agent ; les autres machines sont accessibles via celle-ci.',
       webappOauthPaste: {
         description:
           'Si l’onglet de connexion s’est arrêté sur une adresse qui ne charge pas (ce navigateur n’est pas sur la machine qui exécute Hermes), collez cette adresse ici.'
@@ -809,7 +809,7 @@ export const frRedesign: RedesignOverlay = {
     setupChoiceDesc:
       'Connectez cette application à une machine sur laquelle Hermes fonctionne déjà, ou installez Hermes localement sur cet ordinateur.',
     remoteSetupDesc:
-      'Entrez l’URL de votre machine. Hermes Desktop détectera s’il a besoin d’un jeton ou d’une connexion par navigateur.',
+      'Entrez l’URL de votre machine. Houdry Agent détectera s’il a besoin d’un jeton ou d’une connexion par navigateur.',
     remoteUrlTitle: 'URL de la machine',
     remoteUrlDesc: 'Utilisez l’URL de base de Hermes sur la machine, y compris https:// pour les connexions distantes.',
     probing: 'Détection de l’authentification de la machine...',

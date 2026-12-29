@@ -4,10 +4,10 @@ import type { GatewayHostTranslations } from './types_gateway_host'
 export const esGatewayHost: GatewayHostTranslations = {
   unavailableTitle: 'Ajustes del gateway no disponibles',
   unavailableDesc:
-    'Los ajustes de conexión solo se pueden cambiar desde la app Hermes Desktop en el equipo que la ejecuta.',
+    'Los ajustes de conexión solo se pueden cambiar desde la app Houdry Agent en el equipo que la ejecuta.',
   webappHostTitle: 'Host de Hermes',
   webappHostDesc:
-    'La Webapp siempre se ejecuta en el host de Hermes que la sirve. Las conexiones guardadas de abajo son la lista de esta máquina, compartida con la app Hermes Desktop; los demás gateways se alcanzan a través de este host.',
+    'La Webapp siempre se ejecuta en el host de Hermes que la sirve. Las conexiones guardadas de abajo son la lista de esta máquina, compartida con la app Houdry Agent; los demás gateways se alcanzan a través de este host.',
   useTokenInstead: 'Usar un token de sesión',
   signInInstead: 'Iniciar sesión en su lugar',
   webappOauthPaste: {

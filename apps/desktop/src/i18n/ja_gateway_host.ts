@@ -6,7 +6,7 @@ export const jaGatewayHost: GatewayHostTranslations = {
   unavailableDesc: 'デスクトップ IPC ブリッジはゲートウェイ設定を公開していません。',
   webappHostTitle: 'Hermes ホスト',
   webappHostDesc:
-    'Webapp は常にそれを配信する Hermes ホスト上で動作します。下の保存済み接続はこのマシンの一覧で、Hermes Desktop アプリと共有されます。他のゲートウェイにはこのホスト経由で接続します。',
+    'Webapp は常にそれを配信する Hermes ホスト上で動作します。下の保存済み接続はこのマシンの一覧で、Houdry Agent アプリと共有されます。他のゲートウェイにはこのホスト経由で接続します。',
   useTokenInstead: '代わりにセッショントークンを使う',
   signInInstead: '代わりにサインインする',
   webappOauthPaste: {
