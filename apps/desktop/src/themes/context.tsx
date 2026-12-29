@@ -93,7 +93,7 @@ const normalizeSkin = (name: string | null, portalShell = $portalShell.get()): s
  * much heavier tint, tuned for a bright desktop they don't have.
  */
 const normalizeMode = (value: string | null): ThemeMode =>
-  value === 'light' || value === 'dark' || value === 'system' ? value : 'system'
+  value === 'light' || value === 'dark' || value === 'system' ? value : 'dark'
 
 // ─── Per-profile appearance persistence ─────────────────────────────────────
 // Skin and mode are each stored per profile. "default" isn't a real profile —

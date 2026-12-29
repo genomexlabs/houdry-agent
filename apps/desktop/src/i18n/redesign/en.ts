@@ -804,19 +804,19 @@ export const enRedesign: RedesignOverlay = {
   },
   install: {
     setupChoiceDesc:
-      'Connect this app to a machine already running Hermes, or install Hermes locally on this computer.',
-    setupChoiceDescLocal: 'Install Hermes on this computer, or connect to a machine already running Hermes.',
-    remoteSetupDesc: 'Enter your machine URL. Hermes Desktop will detect whether it needs a token or browser sign-in.',
-    remoteUrlTitle: 'Machine URL',
-    remoteUrlDesc: 'Use the base URL of Hermes on the machine, including https:// when remote.',
-    probing: 'Detecting machine authentication...',
+      'Connect to your private Houdry GPU fabric on this network, or run the minimal local runtime on this computer.',
+    setupChoiceDescLocal: 'Run the minimal Houdry runtime locally, or connect to a Houdry GPU fabric on your network.',
+    remoteSetupDesc: 'Enter your Houdry control-plane URL (e.g. https://10.x.x.x:18080 or https://127.0.0.1:18080).',
+    remoteUrlTitle: 'Fabric URL',
+    remoteUrlDesc: 'Base URL of the Houdry control plane running `houdry serve`.',
+    probing: 'Checking Houdry fabric...',
     authNeedsOauth: provider => `Sign in with ${provider} before testing this machine.`,
-    enterUrlFirst: 'Enter a machine URL first.',
-    tokenDesc: 'Paste the session token from the Hermes .env file on the remote machine.',
+    enterUrlFirst: 'Enter a Houdry fabric URL first.',
+    tokenDesc: 'Optional enrollment or access token for the remote Houdry control plane.',
     incompleteSignInTest: 'Sign in before testing this machine that uses OAuth.',
-    incompleteTokenTest: 'Enter a session token before testing this machine.',
-    connectExistingDesc: 'Use a remote machine with a session token or browser sign-in. No local install will start.',
-    remoteUrlPlaceholder: 'https://hermes.example.com'
+    incompleteTokenTest: 'Enter a token before testing this machine.',
+    connectExistingDesc: 'Join an existing Houdry control plane (Windows, macOS, or Linux). No extra installs needed.',
+    remoteUrlPlaceholder: 'https://127.0.0.1:18080'
   },
   onboarding: {
     headerTitle: "Let's set up your agent"

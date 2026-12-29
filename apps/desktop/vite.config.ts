@@ -290,6 +290,14 @@ export default defineConfig(({ command }) => ({
     },
     fs: {
       allow: fsAllow
+    },
+    proxy: {
+      '/__houdry_fabric': {
+        target: 'https://127.0.0.1:18080',
+        changeOrigin: true,
+        secure: false,
+        rewrite: p => p.replace(/^\/__houdry_fabric/, '')
+      }
     }
   },
   preview: {
