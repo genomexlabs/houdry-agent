@@ -321,7 +321,7 @@ export const enRedesign: RedesignOverlay = {
       loading: 'Loading machine settings...',
       unavailableTitle: 'Machine settings unavailable',
       webappHostDesc:
-        "The Webapp always runs on the machine that serves it. The saved connections below are this machine's list, shared with the Hermes Desktop app; other machines are reached through this one.",
+        "The Webapp always runs on the machine that serves it. The saved connections below are this machine's list, shared with the Houdry Agent app; other machines are reached through this one.",
       webappOauthPaste: {
         description:
           'If the sign-in tab ended on an address that would not load (this browser is not on the machine running Hermes), paste that address here.'
@@ -329,7 +329,7 @@ export const enRedesign: RedesignOverlay = {
       webAccess: {
         pendingOn: 'Saved. The web app will be available after Hermes restarts.',
         pendingOff: 'Turned off. The web app stays available until Hermes restarts.',
-        unavailableDetail: reason => `Hermes couldn't start the web app: ${reason}`,
+        unavailableDetail: reason => `Houdry Agent couldn't start the web app: ${reason}`,
         restartBusy: "Saved. A chat is running, so Hermes didn't restart. Choose Restart Hermes once it ends.",
         restartFailed: "Saved, but Hermes couldn't restart. Choose Restart Hermes to try again.",
         restartFailedBecause: reason => `Hermes couldn't restart: ${reason}`,
