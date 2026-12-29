@@ -965,11 +965,20 @@ async function runBootstrap(opts) {
     //    invoked -- install.ps1's own -NonInteractive handler in those stages
     //    emits skipped=true. We trust the protocol rather than filtering
     //    client-side.
+    // Houdry Agent uses its own local GPU fabric / Ollama orchestration and does
+    // not need the upstream interactive API-key wizard or extra TUI/web products.
+    const HOUDRY_SKIPPED_STAGES = new Set(['setup', 'products'])
+
     for (const stage of manifest.stages) {
       if (abortSignal && abortSignal.aborted) {
         emit({ type: 'failed', error: 'bootstrap cancelled by user' })
 
         return { ok: false, cancelled: true }
+      }
+
+      if (HOUDRY_SKIPPED_STAGES.has(stage.name)) {
+        emit({ type: 'stage', name: stage.name, state: 'skipped', durationMs: 0 })
+        continue
       }
 
       const ev = await runStage({
