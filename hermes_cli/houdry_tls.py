@@ -76,14 +76,20 @@ def pin_houdry_ca(url: str) -> str:
         return ""
 
     dest = _ca_path_for_origin(origin)
+    existing = ""
     if dest.is_file() and dest.stat().st_size > 0:
         try:
-            if "BEGIN CERTIFICATE" in dest.read_text(encoding="utf-8"):
-                return str(dest)
+            text = dest.read_text(encoding="utf-8")
+            if "BEGIN CERTIFICATE" in text:
+                existing = text
         except OSError:
-            pass
+            existing = ""
 
     pem = _fetch_ca_pem(origin)
+    if existing:
+        if pem and _ca_fingerprint(pem) != _ca_fingerprint(existing):
+            logger.warning("Houdry CA for %s does not match the pinned certificate", origin)
+        return str(dest)
     if not pem:
         return ""
     try:
@@ -94,6 +100,10 @@ def pin_houdry_ca(url: str) -> str:
         logger.debug("could not persist Houdry CA pin at %s", dest, exc_info=True)
         return ""
     return str(dest)
+
+
+def _ca_fingerprint(pem: str) -> str:
+    return hashlib.sha256(pem.encode("utf-8")).hexdigest()
 
 
 def _is_private_or_loopback(host: str) -> bool:

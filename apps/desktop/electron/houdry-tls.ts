@@ -89,6 +89,12 @@ export function loadTofuStore(file: string): TofuStore {
 export function persistTofuCA(file: string, origin: string, pem: string): string {
   const fingerprint = createHash('sha256').update(pem).digest('hex')
   const store = loadTofuStore(file)
+  const existing = store[origin]
+
+  // A later fetch must match the CA pinned on first contact.
+  if (existing?.fingerprint && existing.fingerprint !== fingerprint) {
+    return existing.fingerprint
+  }
 
   store[origin] = { fingerprint, pem }
   fs.mkdirSync(path.dirname(file), { recursive: true })
@@ -133,7 +139,12 @@ async function pinRemoteCA(origin: string, timeoutMs: number): Promise<void> {
       return
     }
 
-    persistTofuCA(tofuFile, parsed.origin, res.body)
+    const pinned = persistTofuCA(tofuFile, parsed.origin, res.body)
+
+    if (pinned !== createHash('sha256').update(res.body).digest('hex')) {
+      return
+    }
+
     applyHoudryCATrust(res.body, path.join(path.dirname(tofuFile), 'houdry-ca.crt'))
   } catch {
     // First-contact pin is best-effort; later probes retry.
@@ -154,7 +165,8 @@ export function houdryHttpsGet(
   }
 
   const pinned = opts.ca || pinnedCAForOrigin(origin)
-  const insecure = Boolean(opts.insecure) || !pinned
+  // First contact has no pin yet. After a pin exists, later requests verify it.
+  const insecure = Boolean(opts.skipPin) || (!pinned && !opts.ca)
 
   return new Promise(resolve => {
     const req = https.get(

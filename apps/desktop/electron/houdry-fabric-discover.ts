@@ -96,7 +96,7 @@ export async function probeHoudryControlPlane(
   }
 
   try {
-    const res = await houdryHttpsGet(url, { insecure: true, timeoutMs })
+    const res = await houdryHttpsGet(url, { timeoutMs })
 
     if (!res.ok) {
       return false

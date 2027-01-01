@@ -357,10 +357,21 @@ def build_keepalive_http_client(base_url: str = "", *, async_mode: bool = False,
                 }
                 # Default transport = the https view; otherwise httpx builds a third, never-used
                 # direct transport (pool + SSL context) per client.
-                return client_cls(limits=limits, timeout=timeout, transport=mounts["https://"], mounts=mounts)
-        return client_cls(limits=limits, timeout=timeout, proxy=proxy, mounts=mounts or None, verify=verify)
+                client = client_cls(limits=limits, timeout=timeout, transport=mounts["https://"], mounts=mounts)
+                return _wrap_houdry_client(client, base_url)
+        client = client_cls(limits=limits, timeout=timeout, proxy=proxy, mounts=mounts or None, verify=verify)
+        return _wrap_houdry_client(client, base_url)
     except Exception:
         return None
+
+
+def _wrap_houdry_client(client, base_url: str):
+    try:
+        from agent.houdry_chat_resume import wrap_houdry_chat_client
+
+        return wrap_houdry_chat_client(client, base_url)
+    except Exception:
+        return client
 
 
 def _install_safe_stdio() -> None:
